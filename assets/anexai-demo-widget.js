@@ -20,7 +20,7 @@
   var MAX_CHARS = 300;
   var SESSION_TTL_MS = 30 * 60 * 1000; // como el servidor
   // El mismo saludo que DEMO_GREETING en src/demo/demoClinic.ts.
-  var GREETING = '¡Hola! Soy el asistente de Clínica Dental Anaga. Puedo darle cita, cambiarla o cancelarla, y resolver dudas sobre la clínica. ¿En qué le puedo ayudar?';
+  var GREETING = '¡Hola! Soy el asistente de Clínica Alisio. Puedo darle cita, cambiarla o cancelarla, y resolver dudas sobre la clínica. ¿En qué le puedo ayudar?';
   var NOTICE = 'Demo con una clínica ficticia: no se reserva ninguna cita real. No introduzca datos personales reales.';
 
   var CSS = [
@@ -97,9 +97,9 @@
   root.innerHTML =
     '<style>' + CSS + '</style>' +
     '<button class="bubble" type="button" aria-label="Abrir la demo del asistente" aria-expanded="false">' + ICON_CHAT + '<span class="badge">1</span></button>' +
-    '<section class="panel" role="dialog" aria-label="Demo del asistente de Clínica Dental Anaga">' +
+    '<section class="panel" role="dialog" aria-label="Demo del asistente de Clínica Alisio">' +
       '<header class="header"><div class="avatar" aria-hidden="true">CA</div>' +
-        '<div class="title"><b>Clínica Dental Anaga</b><span>Asistente virtual · demo de Anexai</span></div>' +
+        '<div class="title"><b>Clínica Alisio</b><span>Asistente virtual · demo de Anexai</span></div>' +
         '<button class="close" type="button" aria-label="Cerrar">×</button></header>' +
       '<div class="notice">' + NOTICE + '</div>' +
       '<div class="messages" aria-live="polite"></div>' +
