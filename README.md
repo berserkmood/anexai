@@ -13,7 +13,9 @@ anexai-web/
 ├── terminos.html         Términos y condiciones
 ├── assets/
 │   ├── styles.css
-│   └── img/               Logo e imágenes (añadir aquí)
+│   ├── anexai-demo-widget.js   Demo del asistente (clínica ficticia)
+│   ├── img/               Logo, favicons, imagen para redes y foto
+│   └── video/             Poster del vídeo (el vídeo está en YouTube)
 └── README.md
 ```
 
@@ -22,14 +24,8 @@ páginas HTML servidas tal cual.
 
 ## Pendiente de rellenar antes de publicar
 
-- **Logo**: colocar `assets/img/logo.svg` (o `.png`) — hay un `<img>` con
-  fallback silencioso si el archivo no existe todavía.
-- **Imágenes de referencia** en `index.html`: dos placeholders marcados con
-  comentarios `<!-- IMAGEN DE REFERENCIA ... -->` con las medidas sugeridas.
-- **Vídeo de YouTube** en `index.html` (sección `#video`): el bloque
-  `<iframe>` está comentado con instrucciones paso a paso para pegar el ID
-  del vídeo una vez grabado. Este mismo vídeo es el que hay que adjuntar en
-  la verificación OAuth de Google (ver más abajo).
+- **Vídeo de YouTube** en `index.html` (sección `#video`): se carga al pulsar
+  el poster; el ID del vídeo va en el atributo `data-yt-id`.
 - **Datos legales** en `privacidad.html` y `terminos.html`: buscar los
   textos resaltados tipo `[Nombre o razón social]`, `[NIF/CIF]`,
   `[Dirección completa]`, `[fecha]`, `[plazo de conservación]`.
